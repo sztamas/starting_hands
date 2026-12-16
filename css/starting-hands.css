@@ -13,3 +13,25 @@ body {
 .well {
   margin-top: 20px;
 }
+
+footer {
+  padding-bottom: 30px;
+  margin: auto;
+  width: 310px;
+  font-size: 12px;
+  vertical-align: middle;
+}
+
+footer > span {
+  position: relative;
+  top: 3px;
+}
+
+footer > a > img {
+  vertical-align: middle;
+  height: 20px;
+}
+
+footer > a {
+  float: right;
+}
