@@ -149,8 +149,8 @@ function setMode(newMode) {
 }
 
 function init() {
-  $('#mode .btn').click(modeBtnHandler);
-  $('#answer .btn').click(answerBtnHandler);
+  $('#mode .btn').on('click', modeBtnHandler);
+  $('#answer .btn').on('click', answerBtnHandler);
   setMode('even-distr');
   nextDraw();
 }
